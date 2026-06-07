@@ -1,0 +1,41 @@
+Thermal Voices Clean GitHub Upload Package
+Generated at: 20260607_125606
+
+Source folder: C:\Users\86191\Desktop\thermal-voices-github-ready_20260607_011559_observed_association_patch_20260607_121205
+Output folder: C:\Users\86191\Desktop\thermal-voices-github-clean_20260607_125606
+
+Removed debug references:
+- zz-scene3-final-override.js?v=restore_before_lightblue_20260607_011222
+- scene3b-attention-scene.js?v=restore_before_lightblue_20260607_011222
+- scene3-profile.js?v=restore_before_lightblue_20260607_011222
+
+Files included:
+- .nojekyll
+- assets/atlas_slides/slide_01_physical_heat.png
+- assets/atlas_slides/slide_02_heat_health.png
+- assets/atlas_slides/slide_03_heat_perception.png
+- assets/README.txt
+- data/city_summary.geojson
+- data/city_summary.inline.js
+- hero-three.js
+- index.html
+- observed-association-color-patch.js
+- README.md
+- scene2-comparison.js
+- scene2-safe.css
+- scene3-attention-routing.js
+- scene4-mechanism.js
+- scene4-switch.js
+- scene5-city-implications.js
+- scene5-driver-ranking.js
+- scene5-driver-signal.js
+- scene5-driver-title.js
+- style.css
+
+Potential missing referenced files:
+- assets/earth_clouds.png
+- assets/earth_day.jpg
+
+Upload instruction:
+Upload the CONTENTS of this folder to the GitHub repository root.
+Do not upload the outer folder itself.
